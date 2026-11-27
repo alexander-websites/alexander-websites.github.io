@@ -16,7 +16,7 @@ Ai titolari dai del **Lei**, a meno che non siano loro a passare al tu.
 >
 > *(mostra l'anteprima sul telefono: scorri il menu, tocca "chiama", mostra la mappa)*
 >
-> Mostra il menu, gli orari e l'indirizzo, e i clienti possono chiamarvi con un tocco. Costa [€300] una tantum e posso metterlo online in circa una settimana. Metà per iniziare, metà quando siete soddisfatti.
+> Mostra il menu, gli orari e l'indirizzo, e i clienti possono chiamarvi con un tocco. Costa [€80] una tantum e posso metterlo online in circa una settimana. Metà per iniziare, metà quando siete soddisfatti.
 >
 > Posso lasciarle il mio contatto?
 
@@ -24,7 +24,7 @@ Ai titolari dai del **Lei**, a meno che non siano loro a passare al tu.
 > Nessun problema! Le lascio il mio contatto nel caso cambiasse idea. Buona giornata!
 
 **Se dice "È troppo caro":**
-> Capisco. Il pacchetto Starter di una pagina costa [€300] e il sito dura anni. Se porta anche solo qualche tavolo in più al mese, si ripaga da solo.
+> Capisco. Il pacchetto Starter di una pagina costa [€80] e il sito dura anni. Se porta anche solo qualche tavolo in più al mese, si ripaga da solo.
 
 **Se dice "Abbiamo già Facebook/Instagram":**
 > Ottimo, li collegherei al sito! Un sito però appare molto meglio su Google quando qualcuno cerca "[pizzeria / bar] vicino a me", e funziona anche per chi non usa Instagram.
@@ -48,14 +48,14 @@ Ai titolari dai del **Lei**, a meno che non siano loro a passare al tu.
 >
 > Contiene il menu, gli orari, la mappa e un pulsante per chiamare con un tocco, e funziona su qualsiasi smartphone.
 >
-> Se vi piace, posso metterlo online entro una settimana a [€300]. Si paga metà per iniziare e metà quando siete soddisfatti. Se non vi interessa, nessun problema.
+> Se vi piace, posso metterlo online entro una settimana a [€80]. Si paga metà per iniziare e metà quando siete soddisfatti. Se non vi interessa, nessun problema.
 >
 > Alcuni miei lavori: https://alexander-websites.github.io
 >
 > Cordiali saluti,
 > [Nome]
 > Alexander Websites
-> +39 327 030 3338
+> alexandervodyanov.websites@gmail.com
 
 **Promemoria (dopo 5–7 giorni, una sola volta):**
 > Buongiorno [Nome], volevo solo sapere se ha avuto modo di vedere l'anteprima per [Locale]: [link]. Resto a disposizione per qualsiasi domanda. Grazie!
