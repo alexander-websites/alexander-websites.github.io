@@ -20,7 +20,7 @@
   });
 
   const badge = document.querySelector(".open-now");
-  if (badge) badge.textContent = openNow ? "● Open now" : "○ Closed right now";
+  if (badge) badge.textContent = openNow ? "● Aperto ora" : "○ Ora chiuso";
 
   const year = document.querySelector("[data-year]");
   if (year) year.textContent = now.getFullYear();
