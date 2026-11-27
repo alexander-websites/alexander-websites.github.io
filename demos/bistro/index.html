@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Lume – Seasonal Tasting Menu Restaurant in Padova</title>
+  <meta name="description" content="Lume is an intimate restaurant in Padova with a seasonal tasting menu, natural wines and 24 seats. Dinner Wednesday to Sunday. Reservations recommended.">
+  <meta property="og:title" content="Lume – Seasonal Dining in Padova">
+  <meta property="og:description" content="Seasonal tasting menu, natural wines, 24 seats. Book your table.">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🕯️</text></svg>">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;700&family=Jost:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../../assets/restaurant.css">
+
+  <style>
+    :root {
+      --bg: #14110f; --surface: #1c1815; --text: #efe7dc; --muted: #a89c8d; --line: #2e2823;
+      --accent: #c9a96a; --accent-ink: #14110f;
+      --hero-1: #0d0b0a; --hero-2: #3d2f22;
+      --font-head: "Cormorant Garamond", Georgia, serif; --font-body: "Jost", system-ui, sans-serif;
+    }
+    .hero h1 { font-weight: 500; font-style: italic; }
+    .item .name { font-weight: 500; }
+  </style>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Restaurant",
+    "name": "Lume",
+    "servesCuisine": ["Italian", "Seasonal"],
+    "priceRange": "€€€",
+    "telephone": "+39 049 000 0002",
+    "address": { "@type": "PostalAddress", "streetAddress": "Via Esempio 7", "addressLocality": "Padova", "postalCode": "35100", "addressCountry": "IT" },
+    "openingHours": ["We-Su 19:30-23:00"],
+    "acceptsReservations": "True",
+    "hasMenu": "#menu"
+  }
+  </script>
+</head>
+<body>
+  <div class="demo-banner">Demo website — designed by <a href="../../index.html">Alexander Websites</a></div>
+
+  <header class="site-header">
+    <div class="wrap">
+      <a class="logo" href="#">Lume</a>
+      <nav class="nav">
+        <a href="#about">Philosophy</a><a href="#menu">Menu</a><a href="#gallery">Gallery</a><a href="#visit">Reservations</a>
+      </nav>
+      <a class="btn btn-primary" href="#visit" style="padding:9px 16px">Book</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="wrap">
+        <div class="eyebrow">24 seats · Seasonal tasting menu</div>
+        <h1>An evening<br>by candlelight.</h1>
+        <p class="lead">Seven courses that follow the season, paired with small-producer wines.</p>
+        <div class="actions">
+          <a class="btn btn-primary" href="#visit">Reserve a table</a>
+          <a class="btn btn-ghost" href="#menu">View the menu</a>
+        </div>
+        <span class="open-now">Dinner Wednesday – Sunday</span>
+      </div>
+    </section>
+
+    <section id="about">
+      <div class="wrap about-grid">
+        <div>
+          <h2 class="section-title">Cooking with the season</h2>
+          <p>At Lume, the menu changes with what our farmers bring each week. Chef Giulia cooks simple ingredients with care, inspired by the Euganean Hills near Padova.</p>
+          <p>The dining room has only 24 seats, so every evening feels personal. We recommend booking a few days in advance.</p>
+        </div>
+        <div class="photo">Photo: dining room by candlelight</div>
+      </div>
+    </section>
+
+    <section id="menu" class="alt">
+      <div class="wrap">
+        <h2 class="section-title">Autumn menu</h2>
+        <p class="section-sub">Tasting menu €75 per person · Wine pairing €45 · Vegetarian menu available.</p>
+        <div class="menu-tabs"><a href="#m-tasting">Tasting menu</a><a href="#m-alacarte">À la carte</a></div>
+
+        <div class="menu-cat" id="m-tasting">
+          <h3>Tasting menu</h3>
+          <div class="menu-list">
+            <div class="item"><span class="name">Pumpkin, amaretto, sage</span><span class="price">I</span><span class="desc">A warm welcome from the kitchen</span></div>
+            <div class="item"><span class="name">Beef tartare, hazelnut, egg yolk</span><span class="price">II</span><span class="desc">Hand-cut, with toasted Piedmont hazelnuts</span></div>
+            <div class="item"><span class="name">Tortellini in brodo</span><span class="price">III</span><span class="desc">Made by hand every afternoon</span></div>
+            <div class="item"><span class="name">Risotto, porcini, aged parmesan</span><span class="price">IV</span><span class="desc">36-month Parmigiano Reggiano</span></div>
+            <div class="item"><span class="name">Guinea fowl, chestnut, radicchio</span><span class="price">V</span><span class="desc">Slow-roasted, with its own jus</span></div>
+            <div class="item"><span class="name">Chocolate, olive oil, sea salt</span><span class="price">VI</span><span class="desc">With a glass of something sweet</span></div>
+          </div>
+        </div>
+
+        <div class="menu-cat" id="m-alacarte">
+          <h3>À la carte</h3>
+          <div class="menu-list">
+            <div class="item"><span class="name">Tortellini in brodo</span><span class="price">€18</span><span class="desc">Capon broth, pork and mortadella filling</span></div>
+            <div class="item"><span class="name">Tagliatelle al ragù</span><span class="price">€17</span><span class="desc">Our grandmother's recipe</span></div>
+            <div class="item"><span class="name">Guinea fowl</span><span class="price">€28</span><span class="desc">Chestnut purée, grilled radicchio</span></div>
+            <div class="item"><span class="name">Zuppa inglese</span><span class="price">€10</span><span class="desc">The Emilian classic, our way</span></div>
+          </div>
+        </div>
+
+        <p class="allergen-note"><strong>Allergies and dietary needs:</strong> please let us know when you book so the kitchen can prepare. A full allergen list is available on request.</p>
+      </div>
+    </section>
+
+    <section id="gallery">
+      <div class="wrap">
+        <h2 class="section-title">Gallery</h2>
+        <p class="section-sub">A glimpse of the evening.</p>
+        <div class="gallery">
+          <div class="photo">Photo 1</div><div class="photo">Photo 2</div><div class="photo">Photo 3</div>
+          <div class="photo">Photo 4</div><div class="photo">Photo 5</div>
+        </div>
+      </div>
+    </section>
+
+    <section id="visit" class="alt">
+      <div class="wrap visit-grid">
+        <div class="card">
+          <h3>Reservations & hours</h3>
+          <table class="hours">
+            <tr data-day="1" data-open=""><td>Monday</td><td>Closed</td></tr>
+            <tr data-day="2" data-open=""><td>Tuesday</td><td>Closed</td></tr>
+            <tr data-day="3" data-open="19:30-23:00"><td>Wednesday</td><td>19:30 – 23:00</td></tr>
+            <tr data-day="4" data-open="19:30-23:00"><td>Thursday</td><td>19:30 – 23:00</td></tr>
+            <tr data-day="5" data-open="19:30-23:00"><td>Friday</td><td>19:30 – 23:00</td></tr>
+            <tr data-day="6" data-open="19:30-23:00"><td>Saturday</td><td>19:30 – 23:00</td></tr>
+            <tr data-day="0" data-open="19:30-23:00"><td>Sunday</td><td>19:30 – 23:00</td></tr>
+          </table>
+          <div class="contact-lines">
+            <div>📍 Via Esempio 7, 35100 Padova</div>
+            <a href="tel:+390490000002">📞 +39 049 000 0002</a>
+            <a href="#">📅 Book online</a>
+          </div>
+        </div>
+        <iframe class="map" title="Map to Lume" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+          src="https://maps.google.com/maps?q=Prato%20della%20Valle%20Padova&z=15&output=embed"></iframe>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div>© <span data-year></span> Lume Ristorante</div>
+      <div class="socials"><a href="#">Instagram</a><a href="#">Privacy</a></div>
+    </div>
+  </footer>
+
+  <a class="btn btn-primary call-fab" href="tel:+390490000002">📞 Reserve</a>
+  <script src="../../assets/restaurant.js"></script>
+</body>
+</html>
