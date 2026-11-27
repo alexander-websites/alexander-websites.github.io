@@ -1,82 +1,85 @@
-# Pitch scripts
+# Come presentarsi ai clienti
 
-Fill in the [brackets]. Always have a **demo of their own restaurant** ready on your phone before you contact them. It's the most convincing thing you can show.
+Completa le [parentesi]. Prima di contattare un locale, tieni sempre pronta sul telefono **un'anteprima del sito con il loro nome**. È la cosa che convince di più.
+
+Ai titolari dai del **Lei**, a meno che non siano loro a passare al tu.
 
 ---
 
-## 1. In person (best results)
+## 1. Di persona (funziona meglio)
 
-**When:** a quiet hour, roughly 15:00–17:00 for restaurants or 10:00–11:30 for cafés. Never during lunch or dinner rush.
+**Quando:** in un momento tranquillo, circa 15:00–17:00 per i ristoranti o 10:00–11:30 per i bar. Mai durante il pranzo o la cena.
 
-> Hi, sorry to bother you, is the owner around?
+> Buongiorno, scusi il disturbo, c'è il titolare?
 >
-> I'm [Name], I make websites for local restaurants here in [City]. I noticed [Restaurant] doesn't have a website yet / your website is hard to use on a phone, so I made a quick preview of what one could look like. Can I show you? It takes 30 seconds.
+> Sono [Nome], creo siti web per i locali qui a Padova. Ho visto che [Locale] non ha ancora un sito / che il vostro sito è difficile da usare dal telefono, quindi ho preparato un'anteprima di come potrebbe essere. Posso mostrargliela? Ci vogliono 30 secondi.
 >
-> *(show the demo on your phone: scroll the menu, tap "call", show the map)*
+> *(mostra l'anteprima sul telefono: scorri il menu, tocca "chiama", mostra la mappa)*
 >
-> It shows your menu, hours and location, and people can call you with one tap. It's [€300] one-time, and I can have it live in about a week. You pay half to start and half when you're happy with it.
+> Mostra il menu, gli orari e l'indirizzo, e i clienti possono chiamarvi con un tocco. Costa [€300] una tantum e posso metterlo online in circa una settimana. Metà per iniziare, metà quando siete soddisfatti.
 >
-> Can I leave you my contact? *(give your email or a small card with your portfolio link)*
+> Posso lasciarle il mio contatto?
 
-**If they say "I'm not interested":**
-> No problem! Can I leave my contact in case you change your mind? Have a nice day.
+**Se dice "Non mi interessa":**
+> Nessun problema! Le lascio il mio contatto nel caso cambiasse idea. Buona giornata!
 
-**If they say "It's too expensive":**
-> I understand. The one-page Starter is [€300], and the website keeps working for years. If it brings in even a few extra tables a month, it pays for itself.
+**Se dice "È troppo caro":**
+> Capisco. Il pacchetto Starter di una pagina costa [€300] e il sito dura anni. Se porta anche solo qualche tavolo in più al mese, si ripaga da solo.
 
-**If they say "We already have Facebook/Instagram":**
-> That's great, I'd link to it! A website shows up much better on Google when people search "[food type] near me", and it works for people who don't use Instagram.
+**Se dice "Abbiamo già Facebook/Instagram":**
+> Ottimo, li collegherei al sito! Un sito però appare molto meglio su Google quando qualcuno cerca "[pizzeria / bar] vicino a me", e funziona anche per chi non usa Instagram.
 
-**If they ask about your age:**
-> I'm [age]. I've been building websites for [time] — here are some examples. *(show portfolio)* You don't pay the second half unless you like the result.
+**Se chiede quanti anni hai:**
+> Ho [età] anni. Faccio siti web da [tempo], ecco alcuni esempi. *(mostra il portfolio)* E la seconda metà la paga solo se il risultato le piace.
 
 ---
 
 ## 2. Email
 
-**Subject:** I made a website preview for [Restaurant]
+**Oggetto:** Ho preparato un'anteprima del sito per [Locale]
 
-> Hi [Owner name / Restaurant team],
+> Buongiorno [Nome del titolare / staff di Locale],
 >
-> My name is [Name] and I design websites for restaurants and cafés in [City].
+> mi chiamo [Nome] e creo siti web per ristoranti e bar a Padova.
 >
-> I couldn't find a website for [Restaurant] (or: I noticed your current website is hard to use on a phone), so I made a free preview of what one could look like:
+> Non ho trovato un sito di [Locale] (oppure: ho notato che il vostro sito è difficile da usare dal telefono), quindi ho preparato un'anteprima gratuita di come potrebbe essere:
 >
-> 👉 [link to demo]
+> 👉 [link all'anteprima]
 >
-> It includes your menu, opening hours, a map and a one-tap call button, and it works on every phone.
+> Contiene il menu, gli orari, la mappa e un pulsante per chiamare con un tocco, e funziona su qualsiasi smartphone.
 >
-> If you like it, I can make it live within a week for [€300]. You pay half to start and half once you're happy with it. If not, no problem at all.
+> Se vi piace, posso metterlo online entro una settimana a [€300]. Si paga metà per iniziare e metà quando siete soddisfatti. Se non vi interessa, nessun problema.
 >
-> Examples of my work: [portfolio link]
+> Alcuni miei lavori: https://alexander-websites.github.io
 >
-> Best,
-> [Name]
-> [Your Studio Name]
+> Cordiali saluti,
+> [Nome]
+> Alexander Websites
+> +39 327 030 3338
 
-**Follow-up (5–7 days later, only once):**
-> Hi [Name], just checking whether you had a chance to look at the preview for [Restaurant]: [link]. Happy to answer any questions. Thanks!
+**Promemoria (dopo 5–7 giorni, una sola volta):**
+> Buongiorno [Nome], volevo solo sapere se ha avuto modo di vedere l'anteprima per [Locale]: [link]. Resto a disposizione per qualsiasi domanda. Grazie!
 
 ---
 
-## 3. Instagram DM
+## 3. WhatsApp (solo se ti hanno dato il numero o te l'hanno chiesto)
 
-> Hi! 👋 I'm [Name], a local web designer. I love [something specific: your pistachio cornetto / the new terrace]. I noticed you don't have a website, so I made a quick free preview for you: [link]. If you like it, I can make it live in a week. No pressure!
-
----
-
-## 4. Asking for a testimonial (after launch)
-
-> Hi [Name], I'm really glad the website is live! Would you mind writing one or two sentences about working with me? I'd like to add it to my portfolio. A Google review for [Your Studio Name] would also help me a lot. Thank you!
-
-## 5. Asking for referrals
-
-> If you know another restaurant owner who might want a website, I'd really appreciate an introduction. As a thank you, I'll give you a free month of the care plan.
+> Buongiorno! Sono [Nome], di Alexander Websites. Come promesso, ecco l'anteprima del sito per [Locale]: [link]. Se le piace, posso metterlo online in una settimana. Mi faccia sapere!
 
 ---
 
-## Rules
-- Be honest. Never pretend to be a bigger company than you are.
-- Don't send a cold email more than twice.
-- Don't use their real logo or photos on a *public* demo without asking. Keep demos as private links until they say yes.
-- Visit only during opening hours, in the public area, and tell someone where you're going.
+## 4. Chiedere una recensione (dopo il lancio)
+
+> Buongiorno [Nome], sono contento che il sito sia online! Le andrebbe di scrivere una o due frasi sul lavoro fatto insieme? Vorrei aggiungerle al mio portfolio. Una recensione su Google mi aiuterebbe molto. Grazie mille!
+
+## 5. Chiedere un passaparola
+
+> Se conosce un altro titolare a cui servirebbe un sito, le sarei molto grato per una presentazione. Per ringraziarla, le regalo un mese di assistenza gratuita.
+
+---
+
+## Regole
+- Sii sempre onesto. Non fingere di essere un'azienda più grande di quella che sei.
+- Non mandare più di due email allo stesso locale.
+- Non pubblicare il logo o le foto vere di un locale su un'anteprima *pubblica* senza chiedere. Tieni le anteprime come link privati finché non dicono di sì.
+- Vai nei locali solo durante l'orario di apertura, nella parte aperta al pubblico, e di' a qualcuno dove stai andando.

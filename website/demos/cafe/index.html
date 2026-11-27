@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- SEO: change for every client -->
+  <title>Caffè Aurora – Colazioni, caffè e pasticceria a Padova</title>
+  <meta name="description" content="Caffè Aurora è un bar di quartiere a Padova: caffè di qualità, brioche fresche e pranzi leggeri. Aperto tutti i giorni dalle 7:00.">
+  <!-- Link preview (WhatsApp, Instagram, Facebook) -->
+  <meta property="og:title" content="Caffè Aurora – Caffè e pasticceria a Padova">
+  <meta property="og:description" content="Caffè di qualità, brioche fresche e pranzi leggeri. Aperto tutti i giorni dalle 7:00.">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>☕</text></svg>">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../../assets/restaurant.css">
+
+  <!-- THEME: change these to match the client's brand -->
+  <style>
+    :root {
+      --bg: #fbf6ef; --surface: #ffffff; --text: #2e241d; --muted: #75685d; --line: #eadfd2;
+      --accent: #a8572c; --accent-ink: #fff;
+      --hero-1: #4a2c1d; --hero-2: #c07a45;
+      --font-head: "Fraunces", Georgia, serif; --font-body: "Inter", system-ui, sans-serif;
+    }
+  </style>
+
+  <!-- Google structured data: shows hours, address, menu in search results -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "CafeOrCoffeeShop",
+    "name": "Caffè Aurora",
+    "servesCuisine": ["Caffè", "Pasticceria", "Colazione"],
+    "priceRange": "€",
+    "telephone": "+39 049 000 0000",
+    "address": { "@type": "PostalAddress", "streetAddress": "Via Esempio 12", "addressLocality": "Padova", "postalCode": "35100", "addressCountry": "IT" },
+    "openingHours": ["Mo-Fr 07:00-19:00", "Sa 08:00-19:00", "Su 08:00-14:00"],
+    "hasMenu": "#menu"
+  }
+  </script>
+</head>
+<body>
+  <div class="demo-banner">Sito dimostrativo — realizzato da <a href="../../index.html">Alexander Websites</a></div>
+
+  <header class="site-header">
+    <div class="wrap">
+      <a class="logo" href="#">Caffè Aurora</a>
+      <nav class="nav">
+        <a href="#about">Chi siamo</a><a href="#menu">Menu</a><a href="#gallery">Galleria</a><a href="#visit">Dove siamo</a>
+      </nav>
+      <a class="btn btn-primary" href="tel:+390490000000" style="padding:9px 16px">Chiama</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="wrap">
+        <div class="eyebrow">Padova · Dal 2009</div>
+        <h1>Il buongiorno<br>inizia qui.</h1>
+        <p class="lead">Caffè di qualità, brioche sfornate ogni mattina e un tavolino tranquillo vicino alla finestra.</p>
+        <div class="actions">
+          <a class="btn btn-primary" href="#menu">Vedi il menu</a>
+          <a class="btn btn-ghost" href="https://maps.google.com/?q=Prato+della+Valle+Padova" target="_blank" rel="noopener">Indicazioni stradali</a>
+        </div>
+        <span class="open-now">Aperti tutti i giorni dalle 7:00</span>
+      </div>
+    </section>
+
+    <section id="about">
+      <div class="wrap about-grid">
+        <div>
+          <h2 class="section-title">Un bar di quartiere</h2>
+          <p>Caffè Aurora è un bar a gestione familiare nel cuore di Padova. Il nostro caffè viene da una piccola torrefazione locale e ogni mattina sforniamo brioche, torte e focaccia.</p>
+          <p>Passa per un espresso veloce al banco o fermati per una colazione con calma — il Wi-Fi è gratuito e il cappuccino è ottimo.</p>
+        </div>
+        <div class="photo">Foto: interno del bar</div>
+      </div>
+    </section>
+
+    <section id="menu" class="alt">
+      <div class="wrap">
+        <h2 class="section-title">Menu</h2>
+        <p class="section-sub">Prezzi con servizio al tavolo. Chiedici le torte del giorno.</p>
+        <div class="menu-tabs"><a href="#m-coffee">Caffetteria</a><a href="#m-breakfast">Colazione</a><a href="#m-lunch">Pranzo</a></div>
+
+        <div class="menu-cat" id="m-coffee">
+          <h3>Caffetteria</h3>
+          <div class="menu-list">
+            <div class="item"><span class="name">Espresso</span><span class="price">€1.30</span><span class="desc">Monorigine, miscela della casa o decaffeinato</span></div>
+            <div class="item"><span class="name">Cappuccino</span><span class="price">€1.80</span><span class="desc">Latte intero, scremato, d'avena o di soia</span></div>
+            <div class="item"><span class="name">Flat White</span><span class="price">€2.80</span><span class="desc">Doppio ristretto e latte vellutato</span></div>
+            <div class="item"><span class="name">Iced Latte</span><span class="price">€3.20</span><span class="desc">Latte freddo, doppio espresso e ghiaccio</span></div>
+          </div>
+        </div>
+
+        <div class="menu-cat" id="m-breakfast">
+          <h3>Colazione</h3>
+          <div class="menu-list">
+            <div class="item"><span class="name">Cornetto <span class="tag">V</span></span><span class="price">€1.40</span><span class="desc">Vuota, all'albicocca, alla crema o al pistacchio</span></div>
+            <div class="item"><span class="name">Yogurt Bowl <span class="tag">V</span></span><span class="price">€5.50</span><span class="desc">Yogurt greco, granola, frutta di stagione, miele</span></div>
+            <div class="item"><span class="name">Avocado Toast <span class="tag">VG</span></span><span class="price">€7.00</span><span class="desc">Pane a lievitazione naturale, avocado, limone, peperoncino</span></div>
+            <div class="item"><span class="name">Aurora Breakfast</span><span class="price">€9.50</span><span class="desc">Cappuccino, spremuta, brioche e una fetta di torta</span></div>
+          </div>
+        </div>
+
+        <div class="menu-cat" id="m-lunch">
+          <h3>Pranzo leggero</h3>
+          <div class="menu-list">
+            <div class="item"><span class="name">Focaccia Mortadella</span><span class="price">€6.50</span><span class="desc">Mortadella di Bologna, stracciatella, pistacchio</span></div>
+            <div class="item"><span class="name">Insalata di stagione <span class="tag">V</span></span><span class="price">€8.00</span><span class="desc">Insalata mista, verdure al forno, feta, semi tostati</span></div>
+            <div class="item"><span class="name">Zuppa del giorno <span class="tag">VG</span></span><span class="price">€7.00</span><span class="desc">Servita con pane fatto in casa</span></div>
+            <div class="item"><span class="name">Toast Classico</span><span class="price">€4.50</span><span class="desc">Prosciutto cotto e fontina</span></div>
+          </div>
+        </div>
+
+        <p class="allergen-note"><strong>Allergie?</strong> V = vegetariano, VG = vegano. Segnala al personale eventuali allergie o intolleranze — l'elenco completo degli allergeni è disponibile alla cassa.</p>
+      </div>
+    </section>
+
+    <section id="gallery">
+      <div class="wrap">
+        <h2 class="section-title">Galleria</h2>
+        <p class="section-sub">Seguici su Instagram per le brioche di oggi.</p>
+        <div class="gallery">
+          <div class="photo">Foto 1</div><div class="photo">Foto 2</div><div class="photo">Foto 3</div>
+          <div class="photo">Foto 4</div><div class="photo">Foto 5</div>
+        </div>
+      </div>
+    </section>
+
+    <section id="visit" class="alt">
+      <div class="wrap visit-grid">
+        <div class="card">
+          <h3>Orari di apertura</h3>
+          <table class="hours">
+            <tr data-day="1" data-open="07:00-19:00"><td>Lunedì</td><td>7:00 – 19:00</td></tr>
+            <tr data-day="2" data-open="07:00-19:00"><td>Martedì</td><td>7:00 – 19:00</td></tr>
+            <tr data-day="3" data-open="07:00-19:00"><td>Mercoledì</td><td>7:00 – 19:00</td></tr>
+            <tr data-day="4" data-open="07:00-19:00"><td>Giovedì</td><td>7:00 – 19:00</td></tr>
+            <tr data-day="5" data-open="07:00-19:00"><td>Venerdì</td><td>7:00 – 19:00</td></tr>
+            <tr data-day="6" data-open="08:00-19:00"><td>Sabato</td><td>8:00 – 19:00</td></tr>
+            <tr data-day="0" data-open="08:00-14:00"><td>Domenica</td><td>8:00 – 14:00</td></tr>
+          </table>
+          <div class="contact-lines">
+            <div>📍 Via Esempio 12, 35100 Padova</div>
+            <a href="tel:+390490000000">📞 +39 049 000 0000</a>
+            <a href="mailto:ciao@caffeaurora.example">✉️ ciao@caffeaurora.example</a>
+          </div>
+        </div>
+        <iframe class="map" title="Mappa per Caffè Aurora" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+          src="https://maps.google.com/maps?q=Prato%20della%20Valle%20Padova&z=15&output=embed"></iframe>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div>© <span data-year></span> Caffè Aurora</div>
+      <div class="socials"><a href="#">Instagram</a><a href="#">Facebook</a><a href="#">Privacy</a></div>
+    </div>
+  </footer>
+
+  <a class="btn btn-primary call-fab" href="tel:+390490000000">📞 Chiamaci</a>
+  <script src="../../assets/restaurant.js"></script>
+</body>
+</html>

@@ -1,50 +1,51 @@
-# Client checklist
+# Checklist cliente
 
-## A. Agreement (before you start building)
-- [ ] Package agreed: Starter / Standard / + Care plan
-- [ ] Price and what's included written down in an email the client replied "OK" to
-- [ ] Number of change rounds agreed (usually 2)
-- [ ] Who owns the domain (the client) and when the site is theirs (after final payment)
-- [ ] **50% deposit received**, with a receipt given
+## A. Accordo (prima di iniziare)
+- [ ] Pacchetto scelto: Starter / Standard / + Assistenza
+- [ ] Prezzo e contenuto scritti in un'email a cui il cliente ha risposto "OK"
+- [ ] Numero di giri di modifiche concordato (di solito 2)
+- [ ] Di chi è il dominio (del cliente) e quando il sito diventa suo (dopo il saldo)
+- [ ] **Acconto del 50% ricevuto**, con ricevuta
 
-## B. Content to collect from the client
-Send them this list:
+## B. Materiale da chiedere al cliente
+Manda questa lista al cliente:
 
-- [ ] Logo (PNG or SVG, as large as possible)
-- [ ] 5–10 good photos: food, interior, outside, staff (phone photos are fine if they're bright)
-- [ ] Full menu with prices (a photo of the paper menu is fine)
-- [ ] Which dishes are vegetarian, vegan or gluten-free
-- [ ] Allergen information or a note like "ask staff"
-- [ ] Opening hours, including days closed
-- [ ] Address and phone number
-- [ ] Email (optional)
-- [ ] Instagram / Facebook / TikTok links
-- [ ] Booking link (TheFork, OpenTable…) or "call to book"
-- [ ] Delivery links (Deliveroo, Glovo, Just Eat…)
-- [ ] 2–3 sentences about the place: history, what makes it special
-- [ ] Preferred colors or style (or "you choose")
+> **Per preparare il vostro sito mi servono:**
+> - Logo (PNG o SVG, il più grande possibile)
+> - 5–10 belle foto: piatti, sala, esterno, staff (vanno bene anche foto dal telefono, se luminose)
+> - Menu completo con prezzi (va bene anche una foto del menu cartaceo)
+> - Quali piatti sono vegetariani, vegani o senza glutine
+> - Informazioni sugli allergeni, oppure una nota tipo "chiedere al personale"
+> - Orari di apertura, compresi i giorni di chiusura
+> - Indirizzo e numero di telefono
+> - Email (facoltativa)
+> - Link a Instagram / Facebook / TikTok
+> - Link per prenotare (TheFork, ecc.) oppure "prenotazione telefonica"
+> - Link per le consegne (Deliveroo, Glovo, Just Eat…)
+> - 2–3 frasi sul locale: la storia, cosa lo rende speciale
+> - Colori o stile preferiti (oppure "scegli tu")
 
-## C. Before launch
-- [ ] All prices and hours checked **by the client**, confirmed in writing
-- [ ] Tested on iPhone and Android
-- [ ] Every button works: call, directions, booking, social links
-- [ ] Menu is real text, not only an image
-- [ ] Title and description mention food type and city
-- [ ] Structured data updated (name, address, hours)
-- [ ] Photos compressed; PageSpeed score 90+ on mobile
-- [ ] "Demo website" banner removed
-- [ ] Privacy page added if you use analytics
-- [ ] **Final 50% received**
+## C. Prima del lancio
+- [ ] Prezzi e orari controllati **dal cliente** e confermati per iscritto
+- [ ] Provato su iPhone e Android
+- [ ] Ogni pulsante funziona: chiama, indicazioni, prenota, social
+- [ ] Il menu è testo vero, non solo un'immagine
+- [ ] Titolo e descrizione contengono tipo di locale e città
+- [ ] Dati strutturati aggiornati (nome, indirizzo, orari)
+- [ ] Foto compresse; punteggio PageSpeed da mobile 90+
+- [ ] Banner "Sito dimostrativo" rimosso
+- [ ] Pagina privacy aggiunta se usi statistiche (analytics)
+- [ ] **Saldo del 50% ricevuto**
 
-## D. Launch
-- [ ] Domain registered in the client's name (they pay, roughly €10–15/year)
-- [ ] Site connected to the domain, with HTTPS (padlock) working
-- [ ] Website link added to their **Google Business Profile**
-- [ ] Website link added to their Instagram bio
-- [ ] Testimonial requested
-- [ ] Screenshot added to your portfolio
+## D. Lancio
+- [ ] Dominio registrato a nome del cliente (lo paga lui, circa €10–15 all'anno)
+- [ ] Sito collegato al dominio, con HTTPS (lucchetto) funzionante
+- [ ] Link al sito aggiunto alla **scheda Google (Google Business Profile)**
+- [ ] Link al sito aggiunto alla bio di Instagram del locale
+- [ ] Recensione richiesta
+- [ ] Screenshot aggiunto al tuo portfolio
 
-## E. After launch (care plan clients)
-- [ ] Monthly: check the site still works
-- [ ] Update menu, prices and holiday hours when asked
-- [ ] Before holidays: ask "Do your hours change?"
+## E. Dopo il lancio (clienti con assistenza)
+- [ ] Ogni mese: controlla che il sito funzioni
+- [ ] Aggiorna menu, prezzi e orari quando te lo chiedono
+- [ ] Prima delle feste: chiedi "Cambiano gli orari?"
