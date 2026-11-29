@@ -1,160 +1,22 @@
-<!doctype html>
-<html lang="it">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Lume – Ristorante con menu degustazione stagionale a Padova</title>
-  <meta name="description" content="Lume è un piccolo ristorante a Padova con menu degustazione stagionale, vini naturali e 24 coperti. Cena da mercoledì a domenica. Prenotazione consigliata.">
-  <meta property="og:title" content="Lume – Cucina stagionale a Padova">
-  <meta property="og:description" content="Menu degustazione stagionale, vini naturali, 24 coperti. Prenota il tuo tavolo.">
-  <meta property="og:type" content="website">
-  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🕯️</text></svg>">
-
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;700&family=Jost:wght@400;500&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="../../assets/restaurant.css">
-
-  <style>
-    :root {
-      --bg: #14110f; --surface: #1c1815; --text: #efe7dc; --muted: #a89c8d; --line: #2e2823;
-      --accent: #c9a96a; --accent-ink: #14110f;
-      --hero-1: #0d0b0a; --hero-2: #3d2f22;
-      --font-head: "Cormorant Garamond", Georgia, serif; --font-body: "Jost", system-ui, sans-serif;
-    }
-    .hero h1 { font-weight: 500; font-style: italic; }
-    .item .name { font-weight: 500; }
-  </style>
-
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "Restaurant",
-    "name": "Lume",
-    "servesCuisine": ["Italiana", "Stagionale"],
-    "priceRange": "€€€",
-    "telephone": "+39 049 000 0002",
-    "address": { "@type": "PostalAddress", "streetAddress": "Via Esempio 7", "addressLocality": "Padova", "postalCode": "35100", "addressCountry": "IT" },
-    "openingHours": ["We-Su 19:30-23:00"],
-    "acceptsReservations": "True",
-    "hasMenu": "#menu"
-  }
-  </script>
-</head>
-<body>
-  <div class="demo-banner">Sito dimostrativo — realizzato da <a href="../../index.html">Alexander Websites</a></div>
-
-  <header class="site-header">
-    <div class="wrap">
-      <a class="logo" href="#">Lume</a>
-      <nav class="nav">
-        <a href="#about">Filosofia</a><a href="#menu">Menu</a><a href="#gallery">Galleria</a><a href="#visit">Prenotazioni</a>
-      </nav>
-      <a class="btn btn-primary" href="#visit" style="padding:9px 16px">Prenota</a>
-    </div>
-  </header>
-
-  <main>
-    <section class="hero" style="background-image:linear-gradient(180deg,rgba(0,0,0,.25),rgba(0,0,0,.6)),url('images/hero.jpg')">
-      <div class="wrap">
-        <div class="eyebrow">24 coperti · Menu degustazione stagionale</div>
-        <h1>Una sera<br>a lume di candela.</h1>
-        <p class="lead">Sei portate che seguono le stagioni, abbinate ai vini di piccoli produttori.</p>
-        <div class="actions">
-          <a class="btn btn-primary" href="#visit">Prenota un tavolo</a>
-          <a class="btn btn-ghost" href="#menu">Vedi il menu</a>
-        </div>
-        <span class="open-now">Cena da mercoledì a domenica</span>
-      </div>
-    </section>
-
-    <section id="about">
-      <div class="wrap about-grid">
-        <div>
-          <h2 class="section-title">Cucinare con le stagioni</h2>
-          <p>Da Lume il menu cambia con ciò che i nostri agricoltori portano ogni settimana. La chef Giulia cucina ingredienti semplici con cura, ispirandosi ai Colli Euganei.</p>
-          <p>La sala ha solo 24 coperti, così ogni serata è speciale. Consigliamo di prenotare qualche giorno prima.</p>
-        </div>
-        <div class="photo" role="img" aria-label="La sala del ristorante" style="background-image:url('images/about.jpg')"></div>
-      </div>
-    </section>
-
-    <section id="menu" class="alt">
-      <div class="wrap">
-        <h2 class="section-title">Menu d'autunno</h2>
-        <p class="section-sub">Menu degustazione €75 a persona · Abbinamento vini €45 · Disponibile menu vegetariano.</p>
-        <div class="menu-tabs"><a href="#m-tasting">Degustazione</a><a href="#m-alacarte">Alla carta</a></div>
-
-        <div class="menu-cat" id="m-tasting">
-          <h3>Menu degustazione</h3>
-          <div class="menu-list">
-            <div class="item"><span class="name">Zucca, amaretto, salvia</span><span class="price">I</span><span class="desc">Il benvenuto dalla cucina</span></div>
-            <div class="item"><span class="name">Tartare di manzo, nocciola, tuorlo</span><span class="price">II</span><span class="desc">Battuta al coltello, con nocciole piemontesi tostate</span></div>
-            <div class="item"><span class="name">Tortellini in brodo</span><span class="price">III</span><span class="desc">Fatti a mano ogni pomeriggio</span></div>
-            <div class="item"><span class="name">Risotto, porcini, parmigiano stagionato</span><span class="price">IV</span><span class="desc">Parmigiano Reggiano 36 mesi</span></div>
-            <div class="item"><span class="name">Faraona, castagne, radicchio</span><span class="price">V</span><span class="desc">Arrostita lentamente, con il suo fondo</span></div>
-            <div class="item"><span class="name">Cioccolato, olio d'oliva, sale marino</span><span class="price">VI</span><span class="desc">Con un bicchiere di vino dolce</span></div>
-          </div>
-        </div>
-
-        <div class="menu-cat" id="m-alacarte">
-          <h3>Alla carta</h3>
-          <div class="menu-list">
-            <div class="item"><span class="name">Tortellini in brodo</span><span class="price">€18</span><span class="desc">In brodo di cappone, ripieno di maiale e mortadella</span></div>
-            <div class="item"><span class="name">Tagliatelle al ragù</span><span class="price">€17</span><span class="desc">La ricetta della nonna</span></div>
-            <div class="item"><span class="name">Faraona</span><span class="price">€28</span><span class="desc">Purè di castagne, radicchio alla griglia</span></div>
-            <div class="item"><span class="name">Zuppa inglese</span><span class="price">€10</span><span class="desc">Il classico emiliano, a modo nostro</span></div>
-          </div>
-        </div>
-
-        <p class="allergen-note"><strong>Allergie ed esigenze alimentari:</strong> comunicacele al momento della prenotazione, così la cucina potrà organizzarsi. L'elenco completo degli allergeni è disponibile su richiesta.</p>
-      </div>
-    </section>
-
-    <section id="gallery">
-      <div class="wrap">
-        <h2 class="section-title">Galleria</h2>
-        <p class="section-sub">Uno sguardo alla serata.</p>
-        <div class="gallery">
-          <div class="photo" role="img" aria-label="Lo chef al lavoro" style="background-image:url('images/g1.jpg')"></div><div class="photo" role="img" aria-label="Pasta fatta in casa" style="background-image:url('images/g2.jpg')"></div><div class="photo" role="img" aria-label="Insalata di stagione" style="background-image:url('images/g3.jpg')"></div>
-          <div class="photo" role="img" aria-label="Calici di vino rosso" style="background-image:url('images/g4.jpg')"></div><div class="photo" role="img" aria-label="Tavoli apparecchiati" style="background-image:url('images/g5.jpg')"></div>
-        </div>
-      </div>
-    </section>
-
-    <section id="visit" class="alt">
-      <div class="wrap visit-grid">
-        <div class="card">
-          <h3>Prenotazioni e orari</h3>
-          <table class="hours">
-            <tr data-day="1" data-open=""><td>Lunedì</td><td>Chiuso</td></tr>
-            <tr data-day="2" data-open=""><td>Martedì</td><td>Chiuso</td></tr>
-            <tr data-day="3" data-open="19:30-23:00"><td>Mercoledì</td><td>19:30 – 23:00</td></tr>
-            <tr data-day="4" data-open="19:30-23:00"><td>Giovedì</td><td>19:30 – 23:00</td></tr>
-            <tr data-day="5" data-open="19:30-23:00"><td>Venerdì</td><td>19:30 – 23:00</td></tr>
-            <tr data-day="6" data-open="19:30-23:00"><td>Sabato</td><td>19:30 – 23:00</td></tr>
-            <tr data-day="0" data-open="19:30-23:00"><td>Domenica</td><td>19:30 – 23:00</td></tr>
-          </table>
-          <div class="contact-lines">
-            <div>📍 Via Esempio 7, 35100 Padova</div>
-            <a href="tel:+390490000002">📞 +39 049 000 0002</a>
-            <a href="#">📅 Prenota online</a>
-          </div>
-        </div>
-        <iframe class="map" title="Mappa per Lume" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
-          src="https://maps.google.com/maps?q=Prato%20della%20Valle%20Padova&z=15&output=embed"></iframe>
-      </div>
-    </section>
-  </main>
-
-  <footer class="site-footer">
-    <div class="wrap">
-      <div>© <span data-year></span> Lume Ristorante</div>
-      <div class="socials"><a href="#">Instagram</a><a href="#">Privacy</a></div>
-    </div>
-  </footer>
-
-  <a class="btn btn-primary call-fab" href="mailto:alexandervodyanov.websites@gmail.com?subject=Vorrei%20un%20sito%20come%20questo">✉️ Contattaci</a>
-  <script src="../../assets/restaurant.js"></script>
-</body>
-</html>
+<!doctype html><html lang="it"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lume – Cucina stagionale a lume di candela, Padova</title><meta name="description" content="Lume: sito dimostrativo di Alexander Websites per un ristorante di alta cucina a Padova.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' fill='%230e0c0b'/><text x='50' y='70' font-size='64' text-anchor='middle' fill='%23c9a96a' font-family='Georgia' font-style='italic'>L</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400;1,500&family=Jost:wght@300;400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/lume.css?v=2"></head><body>
+<div class="demo">Sito dimostrativo realizzato da <a href="../../index.html">Alexander Websites</a> · <a href="mailto:alexandervodyanov.websites@gmail.com?subject=Vorrei%20un%20sito%20come%20questo">Vorrei un sito come questo</a></div>
+<header class="nav"><div class="wrap"><a class="logo" href="index.html">Lume</a><nav class="links" aria-label="Menu"><a href="index.html" aria-current="page">Home</a><a href="degustazione.html">Degustazione</a><a href="cucina.html">La cucina</a><a href="cantina.html">Cantina</a><a href="prenota.html">Prenota</a></nav><a class="res" href="prenota.html">Prenota</a><button class="burger" aria-label="Menu"><span></span><span></span></button></div></header><main>
+<section class="hero"><div class="bg"></div><div class="dark"></div><div class="inner"><span class="eyebrow">Padova · 24 coperti</span><h1>Lume</h1>
+<p>Sette portate che seguono le stagioni, servite a lume di candela in una sala di soli ventiquattro coperti.</p><a class="res" href="prenota.html">Prenota un tavolo</a></div><div class="flame" aria-hidden="true"></div><span class="scroll-hint">Scorri</span></section>
+<section><div class="wrap split"><div><span class="eyebrow rv">La filosofia</span><h2 class="t rv" style="--d:1">Cucinare con le stagioni.</h2><svg class="goldline" viewBox="0 0 180 14" aria-hidden="true"><path d="M2 7 C40 -1, 60 15, 90 7 S140 -1, 178 7"/></svg>
+<p class="lead rv" style="--d:2">Il menu cambia con ciò che i nostri agricoltori portano ogni settimana. Ingredienti semplici, trattati con pazienza, in una sala di soli ventiquattro coperti.</p>
+<p class="sig rv" style="--d:3">— La chef</p></div><div class="frame rv" style="--d:1"><img src="images/g1.jpg" alt="La chef al lavoro"></div></div></section>
+<section style="padding-top:0"><div class="trio">
+<a class="tri rv" href="degustazione.html"><div class="ph" style="background-image:url('images/anatra.jpg')"></div><span class="n">I</span><h3>Degustazione</h3><p>Sette portate che raccontano la stagione, con abbinamento vini.</p><span class="more">Scopri il menu</span></a>
+<a class="tri rv" style="--d:1" href="cantina.html"><div class="ph" style="background-image:url('images/cantina.jpg')"></div><span class="n">II</span><h3>Cantina</h3><p>Duecento etichette, con un'attenzione speciale ai piccoli produttori.</p><span class="more">La carta dei vini</span></a>
+<a class="tri rv" style="--d:2" href="prenota.html"><div class="ph" style="background-image:url('images/sala.jpg')"></div><span class="n">III</span><h3>La sala</h3><p>Ventiquattro coperti, candele e il tempo di gustare ogni portata.</p><span class="more">Prenota</span></a>
+</div></section>
+<section class="center"><div class="wrap"><span class="eyebrow rv">Una sera da Lume</span><h2 class="t rv" style="--d:1">Il tempo rallenta.</h2><svg class="goldline" viewBox="0 0 180 14" aria-hidden="true"><path d="M2 7 C40 -1, 60 15, 90 7 S140 -1, 178 7"/></svg><p class="lead rv" style="--d:2">Consigliamo di prenotare qualche giorno prima: la sala è piccola, e ogni serata è pensata per pochi ospiti.</p><div class="rv" style="--d:3;margin-top:34px"><a class="res" href="prenota.html">Prenota</a></div></div></section>
+</main><footer><div class="wrap"><a class="logo" href="index.html">Lume</a><p>Cucina stagionale · 24 coperti · Padova</p>
+<div class="cols"><div><b>Orari</b>Cena, mercoledì – domenica<br>19:30 – 23:00</div><div><b>Indirizzo</b>Via Esempio 7, Padova</div><div><b>Contatti</b>049 000 0002<br><a href="mailto:alexandervodyanov.websites@gmail.com?subject=Vorrei%20un%20sito%20come%20questo">Contattaci</a></div></div>
+<p style="font-size:.8rem">© <span data-y></span> Lume · sito dimostrativo</p></div></footer><script src="assets/lume.js?v=2"></script></body></html>
