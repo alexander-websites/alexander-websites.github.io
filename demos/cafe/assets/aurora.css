@@ -142,3 +142,41 @@ footer a{text-decoration:none}
 .veil.in{animation:veil-in .5s cubic-bezier(.7,0,.2,1) forwards}
 @keyframes veil-in{to{transform:none}}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}.hero h1 .w span{transform:none}.hero p.lead,.hero .actions{opacity:1}.veil{display:none}}
+@media(max-width:600px){.hero{padding-top:34px}.hero h1{font-size:clamp(2.9rem,14vw,4rem)}.hero-art{max-width:340px;margin-top:10px}.badge-open{top:2%}.marquee .track{font-size:1.4rem}.ph-head{padding:54px 0 16px}.ph-head h1{font-size:clamp(2.6rem,12vw,3.6rem)}.tabs{display:flex;overflow-x:auto;flex-wrap:nowrap;max-width:100%;scrollbar-width:none}.tabs::-webkit-scrollbar{display:none}.tabs button{white-space:nowrap;padding:10px 16px}.item{padding:14px 6px}.item img{width:64px;height:64px;flex-basis:64px}.collage{aspect-ratio:1.1}.band{margin:0 10px;border-radius:28px}.stat-row{gap:22px}.stat b{font-size:2rem}}
+
+/* ===== Mobile-first fixes ===== */
+@view-transition{navigation:auto}
+::view-transition-old(root){animation:.35s cubic-bezier(.4,0,1,1) both vt-out-up}::view-transition-new(root){animation:.45s cubic-bezier(0,0,.2,1) both vt-in-up}@keyframes vt-out-up{to{opacity:0;transform:translateY(-24px) scale(.98)}}@keyframes vt-in-up{from{opacity:0;transform:translateY(30px)}}
+html{-webkit-text-size-adjust:100%;overflow-x:clip}
+body{overflow-x:clip}
+.demo{font-size:.74rem;line-height:1.35}
+@media(max-width:600px){.demo .long{display:none}}
+a,button{-webkit-tap-highlight-color:transparent}
+.links{display:flex}
+.sheet{position:fixed;inset:0;z-index:900;background:#3b2418;color:#fbf4ea;display:flex;flex-direction:column;justify-content:center;padding:90px 28px 120px;opacity:0;visibility:hidden;transition:opacity .35s,visibility .35s}
+.sheet nav{display:flex;flex-direction:column;gap:4px}
+.sheet nav a{font-family:"Fraunces",Georgia,serif;font-size:clamp(2.1rem,9vw,2.8rem);line-height:1.15;text-decoration:none;color:inherit;padding:8px 0;opacity:0;transform:translateY(24px);transition:opacity .45s,transform .45s cubic-bezier(.2,.8,.2,1)}
+.sheet nav a[aria-current]{color:#c27b3e}
+.sheet .sheet-cta{margin-top:30px;align-self:flex-start;border:1px solid currentColor;color:inherit;text-decoration:none;padding:14px 22px;border-radius:999px;font-weight:600;opacity:0;transition:opacity .4s .3s}
+body.open .sheet{opacity:1;visibility:visible}
+body.open .sheet nav a{opacity:1;transform:none}
+body.open .sheet nav a:nth-child(2){transition-delay:.05s}body.open .sheet nav a:nth-child(3){transition-delay:.1s}body.open .sheet nav a:nth-child(4){transition-delay:.15s}body.open .sheet nav a:nth-child(5){transition-delay:.2s}
+body.open .sheet .sheet-cta{opacity:1}
+body.open{overflow:hidden}
+.burger{position:relative;z-index:1000}
+body.open .burger span{background:#fbf4ea!important}
+.sheet-close{position:absolute;top:calc(18px + env(safe-area-inset-top));right:18px;width:50px;height:50px;border-radius:50%;border:1px solid currentColor;background:transparent;color:inherit;cursor:pointer}
+.sheet-close span{position:absolute;left:14px;right:14px;top:24px;height:2px;background:currentColor;transform:rotate(45deg)}.sheet-close span+span{transform:rotate(-45deg)}
+.mbar{display:none}
+@media(max-width:960px){
+  .links{display:none!important}
+  .burger{display:block!important}
+  .mbar{display:grid;grid-template-columns:repeat(3,1fr);position:fixed;left:10px;right:10px;bottom:calc(10px + env(safe-area-inset-bottom));z-index:800;background:#3b2418;color:#fbf4ea;border-radius:20px;padding:6px;box-shadow:0 14px 40px -10px rgba(0,0,0,.45);border:1px solid rgba(255,255,255,.08)}
+  .mbar a{display:flex;flex-direction:column;align-items:center;gap:3px;text-decoration:none;color:inherit;font-size:.72rem;font-weight:600;letter-spacing:.02em;padding:9px 4px;border-radius:14px;transition:transform .15s,background .2s}
+  .mbar a:active{transform:scale(.94)}
+  .mbar a.primary{background:#c27b3e;color:#fff}
+  .mbar svg{width:22px;height:22px}
+  footer{padding-bottom:110px!important}
+  section{padding-top:64px!important;padding-bottom:64px!important}
+}
+@media (hover:none){.rv{transition-duration:.8s!important}}
